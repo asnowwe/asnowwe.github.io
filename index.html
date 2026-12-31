@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#8edfff">
+  <title>Asnawi’s Learning Hub</title>
+  <meta name="description" content="Teroka aplikasi pembelajaran Cikgu Asnawi Romly. Belajar bahasa Semai, bahasa Melayu, bahasa Inggeris, abjad dan seni melalui aktiviti interaktif.">
+  <link rel="icon" href="assets/buku.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/nunito-bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/valley.webp" as="image">
+  <link rel="preload" href="assets/asnawi-learning-hub.webp" as="image">
+  <link rel="stylesheet" href="hub.css">
+  <script src="hub.js" defer></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="trophy" viewBox="0 0 24 24">
+      <g stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <path d="M6 2.7h12v5.1c0 5.1-2.8 7.4-6 7.4S6 12.9 6 7.8zM6 5H2c0 4.5 1.6 6.3 4.8 6.3M18 5h4c0 4.5-1.6 6.3-4.8 6.3M12 15.5v5M7.7 21h8.6"/>
+      </g>
+    </symbol>
+    <symbol id="grid" viewBox="0 0 24 24">
+      <rect x="2" y="2" width="8.5" height="8.5" rx="2.6"/>
+      <rect x="13.5" y="2" width="8.5" height="8.5" rx="2.6"/>
+      <rect x="2" y="13.5" width="8.5" height="8.5" rx="2.6"/>
+      <rect x="13.5" y="13.5" width="8.5" height="8.5" rx="2.6"/>
+    </symbol>
+  </svg>
+  <main>
+    <header>
+      <h1><img src="assets/asnawi-learning-hub.webp" alt="Asnawi’s Learning Hub" width="1782" height="502" fetchpriority="high"></h1>
+      <p class="tagline">Pilih, teroka, belajar!</p>
+    </header>
+    <div class="switcher" role="group" aria-label="Pilih paparan" hidden>
+      <button id="all-apps" type="button" aria-pressed="true" aria-controls="apps">
+        <svg aria-hidden="true"><use href="#grid"/></svg>Semua Aplikasi
+      </button>
+      <button id="profile-tab" type="button" aria-pressed="false" aria-controls="profile">
+        <svg aria-hidden="true"><use href="#trophy"/></svg>Pencapaian Saya
+      </button>
+    </div>
+    <p id="opens" class="reader">Dibuka dalam tab baharu.</p>
+    <section id="apps" aria-label="Koleksi aplikasi">
+      <article class="card semai">
+        <a href="https://asnowwe.github.io/my-smart-semai/" target="_blank" rel="noopener noreferrer" aria-describedby="opens">
+          <span class="display"><img class="art" src="assets/apps/semai.webp" alt=""></span>
+          <div class="label">
+            <h2>My Smart Semai</h2>
+            <p>Kamus tiga bahasa</p>
+          </div>
+        </a>
+      </article>
+      <article class="card huruf">
+        <a href="https://asnowwe.github.io/huruforia/" target="_blank" rel="noopener noreferrer" aria-describedby="opens">
+          <span class="display"><img class="art" src="assets/apps/huruf.webp" alt=""></span>
+          <div class="label">
+            <h2>HURUFORIA!</h2>
+            <p>Lukis dan surih huruf</p>
+          </div>
+        </a>
+      </article>
+      <article class="card buddy1">
+        <a href="https://asnowwe.github.io/my-english-buddy-year-1/" target="_blank" rel="noopener noreferrer" aria-describedby="opens">
+          <span class="display"><img class="art" src="assets/apps/buddy1.webp" alt=""></span>
+          <div class="label">
+            <h2>My English Buddy <span>Year 1</span></h2>
+            <p>Fonik dan lagu</p>
+          </div>
+        </a>
+      </article>
+      <article class="card buddy2">
+        <a href="https://asnowwe.github.io/my-english-buddy-year-2/" target="_blank" rel="noopener noreferrer" aria-describedby="opens">
+          <span class="display"><img class="art" src="assets/apps/buddy2.webp" alt=""></span>
+          <div class="label">
+            <h2>My English Buddy <span>Year 2</span></h2>
+            <p>Dengar dan sebut</p>
+          </div>
+        </a>
+      </article>
+      <article class="card sahabat">
+        <a href="https://asnowwe.github.io/sahabat-bm-saya/" target="_blank" rel="noopener noreferrer" aria-describedby="opens">
+          <span class="display"><img class="art" src="assets/apps/sahabat.webp" alt=""></span>
+          <div class="label">
+            <h2>Sahabat BM Saya</h2>
+            <p>Bahasa Melayu Tahun 3</p>
+          </div>
+        </a>
+      </article>
+      <article class="card seni">
+        <a href="https://asnowwe.github.io/kreartif-corner/" target="_blank" rel="noopener noreferrer" aria-describedby="opens">
+          <span class="display"><img class="art" src="assets/apps/seni.webp" alt=""></span>
+          <div class="label">
+            <h2>KreARTif Corner</h2>
+            <p>Seni prasekolah</p>
+          </div>
+        </a>
+      </article>
+    </section>
+    <section id="profile" aria-labelledby="profile-name">
+      <div class="bio">
+        <img src="assets/cup.webp" alt="" width="400" height="300">
+        <div>
+          <p>Pencapaian Saya</p>
+          <h2 id="profile-name">Cikgu Muhammad Nur Asnawi bin Romly</h2>
+        </div>
+      </div>
+      <div class="columns">
+        <div class="awards">
+          <h3>Anugerah dan pengiktirafan</h3>
+          <h4>2026</h4>
+          <ul>
+            <li>Tempat Pertama, Anugerah Kertas Penyelidikan Terbaik
+              <span>Seminar Kajian Tindakan KARYA 2026 anjuran JPN Perlis dan IAB Utara</span></li>
+            <li>Anugerah Guru Inovatif (Kumpulan)<span>Daerah Batang Padang</span></li>
+          </ul>
+          <h4>2024</h4>
+          <ul>
+            <li>Johan Anugerah Khas Pendidikan<span>Guru Gigih Pedalaman Peringkat Kebangsaan</span></li>
+            <li lang="en">Top 10 Finalist, RISE Educators Award</li>
+            <li>Anugerah Ikon Guru Alumni UPSI</li>
+            <li>Anugerah Guru Berwibawa<span>Guru Muda Berpotensi Peringkat Daerah Batang Padang</span></li>
+          </ul>
+        </div>
+        <div class="roles">
+          <h3>Peranan dalam pendidikan</h3>
+          <ul>
+            <li>Jurulatih Utama #S7 Transformasi Pendidikan Orang Asli dan Peribumi<span>BPSH KPM</span></li>
+            <li>Jurulatih Utama Pembelajaran (PIKAP)<span>Sekolah Murid Orang Asli Negeri Perak</span></li>
+            <li>Jurulatih Utama Pemulihan Khas<span>Daerah Batang Padang</span></li>
+            <li>Jurulatih Utama Latihan dalam Perkhidmatan<span>Negeri Perak</span></li>
+            <li>Guru Adiwira JPN Perak</li>
+            <li>Guru KARISMA Kohort 1</li>
+            <li>Edufluencers KPM 4.0</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <footer><span>Oleh Cikgu Asnawi Romly</span></footer>
+  </main>
+  <p role="status" id="status" aria-atomic="true" class="reader"></p>
+</body>
+</html>
