@@ -2,7 +2,7 @@
 
 [Buka laman utama](https://asnowwe.github.io/) · [Pencapaian Saya](https://asnowwe.github.io/#pencapaian)
 
-Di laman ini, murid boleh memilih ikon pada rak untuk membuka aplikasi dalam tab baharu. Setiap aplikasi diuruskan dalam repositori masing-masing.
+Di laman ini, murid boleh memilih ikon pada rak untuk membuka aplikasi dalam tab baharu. Tunas Karakter disediakan dalam folder `tunas-karakter/` di sini. Enam aplikasi terdahulu diuruskan dalam repositori masing-masing.
 
 | Aplikasi | Aktiviti |
 | --- | --- |
@@ -12,6 +12,7 @@ Di laman ini, murid boleh memilih ikon pada rak untuk membuka aplikasi dalam tab
 | [My English Buddy Year 2](https://asnowwe.github.io/my-english-buddy-year-2/) | Mendengar dan menyebut perkataan |
 | [Sahabat BM Saya](https://asnowwe.github.io/sahabat-bm-saya/) | Bahasa Melayu Tahun 3 |
 | [KreARTif Corner](https://asnowwe.github.io/kreartif-corner/) | Aktiviti seni prasekolah |
+| [Tunas Karakter](https://asnowwe.github.io/tunas-karakter/) | Pembentukan karakter Tahun 1, 44 cerita bersuara Aisyah dan 220 aktiviti |
 
 ## Penyelenggaraan
 
